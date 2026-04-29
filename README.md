@@ -1,9 +1,10 @@
-# Mumzworld AI Guide: Pregnancy & Baby Assistant 👶✨
+# Mumzworld AI Guide: Pregnancy & Baby Assistant
 
 **Submission for Mumzworld AI Intern | Track A**  
 **Name:** Ritik  
 
-> 🎥 **[INSERT YOUR 3-MINUTE LOOM WALKTHROUGH LINK HERE]**
+> **Live Demo:** [https://mummz-ai.vercel.app/](https://mummz-ai.vercel.app/)
+> **Loom Walkthrough (3 min):** [https://www.loom.com/share/fb0606b58f8f4653a5c46ebbe066467b](https://www.loom.com/share/fb0606b58f8f4653a5c46ebbe066467b)
 
 ## The Problem
 Expecting mothers and new parents are often overwhelmed by the sheer volume of baby products and advice available. They frequently suffer from decision paralysis, unsure of what they specifically need during a particular pregnancy week or baby age. 
@@ -15,7 +16,7 @@ It provides this guidance in both **English and Modern Standard Arabic**, direct
 
 ---
 
-## 🛠️ Architecture, Tooling & Workflow
+## Architecture, Tooling & Workflow
 
 I designed this prototype to be blazingly fast, modular, and extremely easy to test.
 
@@ -39,7 +40,7 @@ I designed this prototype to be blazingly fast, modular, and extremely easy to t
 
 ---
 
-## 📊 Evaluations
+## Evaluations
 
 I built a custom automated evaluation suite (`scripts/evaluate.js`) to rigorously test the AI's behavior across 10 different edge cases.
 
@@ -56,7 +57,7 @@ node scripts/evaluate.js
 
 ---
 
-## ⚖️ Tradeoffs & Future Improvements
+## Tradeoffs & Future Improvements
 
 1. **Local JSON vs Database**: 
    - *Tradeoff*: For this prototype, I used a static `dataset.json` file. It's incredibly fast for prototyping but doesn't scale.
@@ -70,7 +71,7 @@ node scripts/evaluate.js
 
 ---
 
-## 🚀 Setup & Run Instructions
+## Setup & Run Instructions
 
 **1. Install Dependencies**
 ```bash
