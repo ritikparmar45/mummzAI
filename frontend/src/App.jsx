@@ -23,7 +23,7 @@ function App() {
       : { type, age };
 
     try {
-      const response = await fetch('http://localhost:3000/guide', {
+      const response = await fetch('/guide', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
