@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Pregnancy Multivitamins",
+    "category": "Health",
+    "stage": "Week 1–12",
+    "description": "Essential nutrients for early fetal development, including folic acid."
+  },
+  {
+    "name": "Anti-Nausea Wristbands",
+    "category": "Care",
+    "stage": "Week 1–12",
+    "description": "Relieves morning sickness symptoms common in the first trimester."
+  },
+  {
+    "name": "What to Expect When You're Expecting (Book)",
+    "category": "Education",
+    "stage": "Week 1–12",
+    "description": "A comprehensive guide to pregnancy, month by month."
+  },
+  {
+    "name": "Ginger Candies for Nausea",
+    "category": "Health",
+    "stage": "Week 1–12",
+    "description": "Natural ginger drops to help soothe an upset stomach."
+  },
+  {
+    "name": "Maternity Support Pillow",
+    "category": "Comfort",
+    "stage": "Week 13–24",
+    "description": "Provides support for the growing belly and helps with better sleep."
+  },
+  {
+    "name": "Stretch Mark Cream",
+    "category": "Skincare",
+    "stage": "Week 13–24",
+    "description": "Keeps skin hydrated and improves elasticity as it stretches."
+  },
+  {
+    "name": "Maternity Yoga Pants",
+    "category": "Clothing",
+    "stage": "Week 13–24",
+    "description": "Comfortable, stretchy pants that expand with the baby bump."
+  },
+  {
+    "name": "Birthing Exercise Ball",
+    "category": "Fitness",
+    "stage": "Week 13–24",
+    "description": "Helps with posture and relieves back pain during the second trimester."
+  },
+  {
+    "name": "Hospital Bag Organizer",
+    "category": "Preparation",
+    "stage": "Week 25–40",
+    "description": "Helps pack essentials for the big day at the hospital."
+  },
+  {
+    "name": "Baby Diaper Caddy",
+    "category": "Organization",
+    "stage": "Week 25–40",
+    "description": "Keeps diapering essentials handy for the first few weeks at home."
+  },
+  {
+    "name": "Nursing Bras",
+    "category": "Clothing",
+    "stage": "Week 25–40",
+    "description": "Comfortable and essential preparation for breastfeeding."
+  },
+  {
+    "name": "Postpartum Recovery Kit",
+    "category": "Health",
+    "stage": "Week 25–40",
+    "description": "Includes cooling pads, soothing sprays, and recovery underwear."
+  },
+  {
+    "name": "Newborn Swaddle Wrap",
+    "category": "Baby Care",
+    "stage": "0–3 months",
+    "description": "Mimics the womb and helps prevent the startle reflex for better sleep."
+  },
+  {
+    "name": "Digital Thermometer",
+    "category": "Health",
+    "stage": "0–3 months",
+    "description": "A must-have for monitoring baby's temperature accurately."
+  },
+  {
+    "name": "White Sound Machine",
+    "category": "Sleep",
+    "stage": "0–3 months",
+    "description": "Helps soothe newborns to sleep by masking household noises."
+  },
+  {
+    "name": "Nursing Pillow",
+    "category": "Feeding",
+    "stage": "0–3 months",
+    "description": "Ergonomic support for feeding time to prevent back and neck strain."
+  },
+  {
+    "name": "Soft Tummy Time Mat",
+    "category": "Development",
+    "stage": "3–6 months",
+    "description": "Encourages motor skill development and strengthens neck muscles."
+  },
+  {
+    "name": "Teething Ring",
+    "category": "Care",
+    "stage": "3–6 months",
+    "description": "Soothes sore gums as baby starts teething."
+  },
+  {
+    "name": "Baby Carrier Backpack",
+    "category": "Mobility",
+    "stage": "3–6 months",
+    "description": "Allows parents to carry their baby hands-free while maintaining closeness."
+  },
+  {
+    "name": "High Contrast Soft Books",
+    "category": "Development",
+    "stage": "3–6 months",
+    "description": "Stimulates visual development with black, white, and bold colors."
+  },
+  {
+    "name": "Baby Food Processor",
+    "category": "Feeding",
+    "stage": "6–12 months",
+    "description": "Great for making fresh, healthy purees as baby starts solids."
+  },
+  {
+    "name": "Sippy Cup",
+    "category": "Feeding",
+    "stage": "6–12 months",
+    "description": "Helps transition baby from bottle to independent drinking."
+  },
+  {
+    "name": "Stacking Rings Toy",
+    "category": "Play",
+    "stage": "6–12 months",
+    "description": "Develops hand-eye coordination and problem-solving skills."
+  },
+  {
+    "name": "Silicone Suction Bowls",
+    "category": "Feeding",
+    "stage": "6–12 months",
+    "description": "Prevents spills and messes as baby learns to self-feed."
+  },
+  {
+    "name": "Activity Walker",
+    "category": "Mobility",
+    "stage": "6–12 months",
+    "description": "Provides support as baby learns to pull up and take first steps."
+  },
+  {
+    "name": "Baby Sun Hat",
+    "category": "Clothing",
+    "stage": "0–12 months",
+    "description": "Protects baby's delicate skin from UV rays during outdoor trips."
+  },
+  {
+    "name": "Video Baby Monitor",
+    "category": "Safety",
+    "stage": "0–12 months",
+    "description": "Allows parents to keep a close eye and ear on sleeping babies from anywhere."
+  }
+]
