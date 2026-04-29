@@ -108,11 +108,9 @@ app.post('/guide', async (req, res) => {
     }
 });
 
-// Serve frontend in production
-app.use(express.static(path.join(__dirname, 'frontend', 'dist')));
-
-app.get('*', (req, res) => {
-    res.sendFile(path.join(__dirname, 'frontend', 'dist', 'index.html'));
+// Simple health check route
+app.get('/', (req, res) => {
+    res.send("Mummzworld AI Backend is running successfully!");
 });
 
 app.listen(PORT, () => {
